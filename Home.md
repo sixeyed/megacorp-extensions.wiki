@@ -1,9 +1,9 @@
 # Extension Method Library
 
-## [Extensions.System](Extensions.System.md)
+## [Extensions.System](Extensions.System)
 
-- [`DateTimeExtensions`](Extensions.System.md#datetimeextensions)
-- [`StringExtensions`](Extensions.System.md#stringextensions)
+- [`DateTimeExtensions`](Extensions.System#datetimeextensions)
+- [`StringExtensions`](Extensions.System#stringextensions)
 
 ## [Microsoft.AspNetCore.Builder](Microsoft.AspNetCore.Builder.md)
 
