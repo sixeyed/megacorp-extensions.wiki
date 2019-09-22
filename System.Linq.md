@@ -1,5 +1,7 @@
 ## `IEnumerableExtensions`
 
+> Package: `Extensions.System`
+
 Extensions to `System.Collections.Generic.IEnumerable`1`
 ```csharp
 public static class System.Linq.IEnumerableExtensions

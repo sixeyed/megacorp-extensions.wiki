@@ -1,5 +1,7 @@
 ## `IServiceCollectionExtensions`
 
+> Package: `Extensions.Diagnostics`
+
 Extensions to ASP.NET Core services
 ```csharp
 public static class Microsoft.Extensions.DependencyInjection.IServiceCollectionExtensions

@@ -1,5 +1,7 @@
 ## `IApplicationBuilderExtensions`
 
+> Package: `Extensions.AspNetCore`
+
 Extensions for `Microsoft.AspNetCore.Builder.IApplicationBuilder`
 ```csharp
 public static class Microsoft.AspNetCore.Builder.IApplicationBuilderExtensions

@@ -1,5 +1,7 @@
 ## `DateTimeExtensions`
 
+> Package: `Extensions.System`
+
 Extensions to `System.DateTime`
 ```csharp
 public static class Extensions.System.DateTimeExtensions
@@ -14,6 +16,8 @@ Static Methods
 
 
 ## `StringExtensions`
+
+> Package: `Extensions.System`
 
 Extensions to <see cref="T:System.String"></see>
 ```csharp

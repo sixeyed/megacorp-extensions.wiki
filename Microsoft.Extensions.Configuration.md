@@ -1,5 +1,7 @@
 ## `ConfigurationExtensions`
 
+> Package: `Extensions.Configuration`
+
 Extensions to .NET Standard config framework
 ```csharp
 public static class Microsoft.Extensions.Configuration.ConfigurationExtensions
