@@ -1,23 +1,23 @@
 # Extension Method Library
 
-## [Extensions.System](Extensions.System.md)
+## [Extensions.System](Extensions.System)
 
-- [`DateTimeExtensions`](Extensions.System.md#datetimeextensions)
-- [`StringExtensions`](Extensions.System.md#stringextensions)
+- [`DateTimeExtensions`](Extensions.System#datetimeextensions)
+- [`StringExtensions`](Extensions.System#stringextensions)
 
-## [Microsoft.AspNetCore.Builder](Microsoft.AspNetCore.Builder.md)
+## [Microsoft.AspNetCore.Builder](Microsoft.AspNetCore.Builder)
 
-- [`IApplicationBuilderExtensions`](Microsoft.AspNetCore.Builder.md#iapplicationbuilderextensions)
+- [`IApplicationBuilderExtensions`](Microsoft.AspNetCore.Builder#iapplicationbuilderextensions)
 
-## [Microsoft.Extensions.Configuration](Microsoft.Extensions.Configuration.md)
+## [Microsoft.Extensions.Configuration](Microsoft.Extensions.Configuration)
 
-- [`ConfigurationExtensions`](Microsoft.Extensions.Configuration.md#configurationextensions)
+- [`ConfigurationExtensions`](Microsoft.Extensions.Configuration#configurationextensions)
 
-## [Microsoft.Extensions.DependencyInjection](Microsoft.Extensions.DependencyInjection.md)
+## [Microsoft.Extensions.DependencyInjection](Microsoft.Extensions.DependencyInjection)
 
-- [`IServiceCollectionExtensions`](Microsoft.Extensions.DependencyInjection.md#iservicecollectionextensions)
+- [`IServiceCollectionExtensions`](Microsoft.Extensions.DependencyInjection#iservicecollectionextensions)
 
-## [System.Linq](System.Linq.md)
+## [System.Linq](System.Linq)
 
-- [`IEnumerableExtensions`](System.Linq.md#ienumerableextensions)
+- [`IEnumerableExtensions`](System.Linq#ienumerableextensions)
 
