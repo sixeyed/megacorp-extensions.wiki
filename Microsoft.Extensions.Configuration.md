@@ -12,6 +12,6 @@ Static Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `IConfigurationBuilder` | AddStandardProviders(this `IConfigurationBuilder` config) |  | 
+| `IConfigurationBuilder` | AddStandardProviders(this `IConfigurationBuilder` config) | Adds the standard config providers for configs and secrets | 
 
 
